@@ -1,0 +1,50 @@
+# Terraform: estado e variáveis podem conter senhas
+# (.terraform.lock.hcl deve ser versionado: fixa as versões dos providers)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Chaves e credenciais
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+azure-credentials*.json
+.aws/
+.azure/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Kubernetes
+kubeconfig*
+*.kubeconfig
+
+# Ansible
+*.retry
+.vault_pass*
+
+# Python e Node
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Sistema e editor
+.DS_Store
+.vscode/
+.idea/
